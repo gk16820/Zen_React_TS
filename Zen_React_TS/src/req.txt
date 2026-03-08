@@ -1,0 +1,21 @@
+//browser router
+Routing in react is used to show different pages(components) based on the URL, without reloading the page in the browser
+
+Routing core things
+---------------------------------------------
+SPA -> no reloading, in the browser only page will be loaded, and all the components will be rendered
+BrowserRouter -> Enables the routing in the browser 
+Routes -> routing container 
+Route -> individual routes 
+Link -> navigation 
+useNavigate -> routing hook used for the redirects 
+useParams -> dynamic data
+
+
+
+------------------------------------------------------------------------------
+
+By default react doest not providig routing capabilities, if wanted to implement routing, we have to install the 3rd party pacakge 
+
+"npm install react-router-dom"
+

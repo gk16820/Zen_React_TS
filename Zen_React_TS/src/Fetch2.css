@@ -1,0 +1,28 @@
+.container {
+	max-width: 1200;
+	margin: auto;
+	padding: 20px;
+}
+
+.flex {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 40px
+}
+
+.card {
+	background-color: rgb(239, 226, 221);
+	border-radius: 10px;
+	overflow: hidden;
+	padding: 30px;
+	margin: 32px;
+	color: black;
+	font-size: 22px;
+}
+
+.image {
+	border: 7px solid orange;
+	width: 20%;
+	object-fit: cover;
+}
